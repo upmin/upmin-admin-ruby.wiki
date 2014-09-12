@@ -29,7 +29,7 @@ authenticate :user, lambda { |u| u.admin? } do
 end
 ```
 
-## Support/Feedback
+## Support & Feedback
 
 The goal of Upmin is to make it easier to build admin pages with minimal effort. With that in mind, we are always looking for feedback and suggestions. You can get in touch several ways.
 

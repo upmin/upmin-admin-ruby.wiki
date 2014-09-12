@@ -1,6 +1,6 @@
 # Customizing Model Views in upmin-admin
 
-One of the most common things you will want to do with your admin pages is customize how things are displayed. Below we cover how everything is rendered in `upmin-admin`, as well as how to customize those views. You can also find videos demonstrating some customizations on [the Upmin website](https://www.upmin.com/admin-rails).
+One of the most common things you will want to do with your admin pages is customize how things are displayed. Below we cover how everything is rendered in `upmin-admin`, as well as how to customize those views. You can also find videos demonstrating some customizations on [the Upmin Admin website](https://www.upmin.com/admin-rails).
 
 
 

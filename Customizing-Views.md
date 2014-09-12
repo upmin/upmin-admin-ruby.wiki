@@ -6,7 +6,7 @@ One of the most common things you will want to do with your admin pages is custo
 
 ## Customizing Views
 
-Customizing views in Upmin is designed to be easiy and familiar. You don't need to learn Arbre or any other new language to create views - you simply edit partials that you are familiar with. By default Upmin uses [Haml](http://haml.info/) but you are free to use **erb**, or whatever else you are familiar with.
+Customizing views in upmin-admin is designed to be easy and familiar. You don't need to learn Arbre or any other new language to create views - you simply edit partials that you are familiar with. By default upmin-admin uses [Haml](http://haml.info/) but you are free to use **erb**, or whatever else you are familiar with.
 
 Because we will be working with partials, the first thing we need to go over is the directory structure. Upmin expects all model partials to be under the path `app/views/upmin/partials/models`.
 

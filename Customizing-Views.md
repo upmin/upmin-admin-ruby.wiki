@@ -3,12 +3,19 @@
 One of the most common things you will want to do with your admin pages is customize how things are displayed. Below we cover how everything is rendered in `upmin-admin`, as well as how to customize those views. You can also find videos demonstrating some customizations on [the Upmin website](https://www.upmin.com/admin-rails).
 
 
-
 ## Customizing Views
 
-Customizing views in upmin-admin is designed to be easy and familiar. You don't need to learn Arbre or any other new language to create views - you simply edit partials that you are familiar with. By default upmin-admin uses [Haml](http://haml.info/) but you are free to use **erb**, or whatever else you are familiar with.
+Customizing views in upmin-admin is designed to be easy and familiar. You don't need to learn Arbre or any other new language to create views - you simply edit partials that you are familiar with. By default upmin-admin uses [Haml](http://haml.info/) but you are free to use **erb**, or whatever else you are familiar with. Because we will be working with partials, the first thing we need to go over is the directory structure.
 
-Because we will be working with partials, the first thing we need to go over is the directory structure. Upmin expects all model partials to be under the path `app/views/upmin/partials/models`.
+### Partials Folder Structure
+
+upmin-admin expects all partials to be under the path `app/views/upmin/partials/`. Under this folder there are 5 subfolders for partials:
+
+- `models` - this is where model partials are stored
+- `attributes` - this is where attribute partials are stored. 
+- `models` - this is where model partials are stored
+- `models` - this is where model partials are stored
+
 
 
 ### Customizing Model Views

@@ -4,7 +4,7 @@ Upmin Admin is a framework for creating powerful admin backends with minimal eff
 
 ## Demo Videos
 
-To see videos showing how to install and giving a pretty good overview of the main features of `upmin-admin` go to [https://www.upmin.com/admin-rails](https://www.upmin.com/admin-rails).
+To see videos showing how to install and giving a pretty good overview of the main features of upmin-admin go to [https://www.upmin.com/admin-rails](https://www.upmin.com/admin-rails).
 
 ### Demo Application
 

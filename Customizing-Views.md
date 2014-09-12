@@ -92,7 +92,16 @@ These are broken into 2 priorty lists - the collection of results and the indivu
 
 - `as:` option - This isn't documented well, but basically you can pass an `{as: "partial_name"}` option to the `up_search_results` render method, and it will try to use the partial at `app/views/upmin/partials/search_results/partial_name` first.
 
-- `#{model_name.pluralize}` - eg: Order results would try using `app/views/upmin/partials/search_resutls/orders`.
+- `#{model_name.pluralize}` - eg: Order results would try using `app/views/upmin/partials/search_results/orders`.
+
+- `results` - This is the default partial provided by upmin-admin to render any search results collection that doesn't have it's own partial.
+
+
+##### Search Results Singleton Partial Priority List
+
+- `as:` option - This isn't documented well, but basically you can pass an `{as: "partial_name"}` option to the `up_search_results` render method, and it will try to use the partial at `app/views/upmin/partials/search_results/partial_name` first.
+
+- `#{model_name}` - eg: Individual orders in a search collection would try using `app/views/upmin/partials/search_results/order`.
 
 - `results` - This is the default partial provided by upmin-admin to render any search results collection that doesn't have it's own partial.
 

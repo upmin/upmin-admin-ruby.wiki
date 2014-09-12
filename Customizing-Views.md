@@ -58,3 +58,41 @@ The basic gist is that a priority list is created for whatever is being rendered
 
 - `unknown` - This is the default partial provided by upmin-admin to render any data type that doesn't have it's own partial. upmin-admin also provides some partials for common data types, like string, datetime, and a few others so this isn't use all the time by default.
 
+
+#### Actions Partial Priority List
+
+- `as:` option - This isn't documented well, but basically you can pass an `{as: "partial_name"}` option to the `up_action` render method, and it will try to use the partial at `app/views/upmin/partials/actions/partial_name` first.
+
+- `#{model_name}_#{action_name}` - eg: Order#refund would try using `app/views/upmin/partials/actions/order_refund`.
+
+- `#{action_name}` - eg: Order#refund would try using `app/views/upmin/partials/actions/refund`.
+
+- `action` - This is the default partial provided by upmin-admin to render any action that doesn't have it's own partial.
+
+
+
+#### Associations Partial Priority List
+
+TODO(jon): Add association partial priority list.
+
+
+
+#### Search Boxes Partial Priority List
+
+TODO(jon): Add search boxes partial priority list.
+
+
+
+#### Search Results Partial Priority List
+
+These are broken into 2 priorty lists - the collection of results and the indivudual result objects. eg the default "results" partial is used to render a bunch of individual "result" partials. Both are these are stored under `app/views/upmin/partials/search_results/`.
+
+
+##### Search Results Collection Partial Priority List
+
+- `as:` option - This isn't documented well, but basically you can pass an `{as: "partial_name"}` option to the `up_search_results` render method, and it will try to use the partial at `app/views/upmin/partials/search_results/partial_name` first.
+
+- `#{model_name.pluralize}` - eg: Order results would try using `app/views/upmin/partials/search_resutls/orders`.
+
+- `results` - This is the default partial provided by upmin-admin to render any search results collection that doesn't have it's own partial.
+

@@ -9,13 +9,39 @@ Customizing views in upmin-admin is designed to be easy and familiar. You don't 
 
 ### Partials Folder Structure
 
-upmin-admin expects all partials to be under the path `app/views/upmin/partials/`. Under this folder there are 5 subfolders for partials:
+upmin-admin expects all partials to be under the path `app/views/upmin/partials/`. Under this folder there are 6 subfolders for partials:
 
-- `models` - this is where model partials are stored
-- `attributes` - this is where attribute partials are stored. 
-- `models` - this is where model partials are stored
-- `models` - this is where model partials are stored
+- `models` - This is where model partials are stored. eg `_user.html.erb` to render a User model.
 
+- `attributes` - This is where attribute partials are stored. eg `_user_avatar.html.erb` to render a User's avatar.
+
+- `actions` - This is where action partials are stored. eg `_shipment_refund.html.erb` to render the Shipment#refund method form.
+
+- `associations` - This is where association partials are stored. eg `_user_orders` to render a User's orders list. These are currently not well documented, but work very similarly to other partials and we are always happy to help on [HipChat](http://www.hipchat.com/gvREostp6).
+
+- `search_boxes` - This is where search box partials are stored. These are currently not well documented, but we are always happy to help on [HipChat](http://www.hipchat.com/gvREostp6).
+
+- `search_results` - This is where search result partials are stored. eg `_product.html.erb` to render each product result for a product search.
+
+
+### How Partials are Rendered
+
+Partials are rendered using up_* helper methods that are injected into both  `ActionView` and `ActionController`. For a full list of these check out [`render.rb`](https://github.com/upmin/upmin-admin-ruby/blob/master/lib/upmin/railties/render.rb) and bug us on [HipChat](http://www.hipchat.com/gvREostp6) to finish the documentation for them :grinning:.
+
+### How Partials are Selected
+
+upmin-admin decides which partial to render in a deterministic fashion making it easy to predict which partial will be used for each attribute, model, search result, or anything else. You can see the source for this here: [`render_helpers.rb`](https://github.com/upmin/upmin-admin-ruby/blob/master/lib/upmin/railties/render_helpers.rb).
+
+The basic gist is that a priority list is created for whatever is being rendered, and upmin-admin attempts the top partial on the list, and continues down it until it finally finds a partial that exists.
+
+
+#### Model Partial Priority List
+
+- `as:` option - This isn't documented well, but basically you can pass an `{as: "partial_name"}` option to the `up_model` render method, and it will try to use the partial at `app/views/upmin/partials/models/partial_name` first.
+
+- `#{model_name}` - Whatever the model's class.name.underscore value is will be tried next. eg: SuperCoolModel would be try to render using `app/views/upmin/partials/models/super_cool_model`.
+
+- `model` - This is the default partial provided by upmin-admin to render any model. It can be customized however you see fit, or you can just use it for a reference on how we render attributes, actions, and associations inside a model. It is located at [`app/views/upmin/partials/models/_model.html.haml`](https://github.com/upmin/upmin-admin-ruby/blob/master/app/views/upmin/partials/models/_model.html.haml).
 
 
 ### Customizing Model Views

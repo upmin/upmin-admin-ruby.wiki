@@ -61,6 +61,6 @@ Syntax:
 `a_method{|block| ...}`.
 * Follow the conventions you see used in the source already.
 * Try to use parenthesis in most cases. This isn't the norm with most Ruby or Rails applications, but we tend to use them so try to as well.
-* Use the keyword `return` when your method's return value is supposed to be used. eg `is_admin?` would `return false`, but `set_age(age)` may return the age now, but a future change may cause it to return something else. This helps document when other code should use a return value form a method.
+* Use the keyword `return` when your method's return value is supposed to be used. eg `is_admin?` would `return false`, but `set_age(age)` may return the age now, but a future change may cause it to return something else. This helps document when other code should use a return value from a method.
 
 We don't always follow these rules perfectly, so if you see us missing one feel free to make a commit updating it.

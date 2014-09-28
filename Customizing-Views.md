@@ -15,7 +15,7 @@ Upmin Admin is a Rails engine, which means that you can override any controller,
 
 Actions are methods that you want to expose in your admin pages. For example, you might want to expose the `Order#issue_refund` method to your admin team. By default, Upmin Admin uses a single partial to render all associations, but tries several other partials before falling back on the default. 
 
-You can find the [default partial for associations here](https://github.com/upmin/upmin-admin-ruby/tree/master/app/views/upmin/partials/actions) and you can see how the partials list is generated in the [RenderHelper](https://github.com/upmin/upmin-admin-ruby/blob/master/lib/upmin/railties/render_helpers.rb#L95) class.
+You can find the [default partial for actions here](https://github.com/upmin/upmin-admin-ruby/tree/master/app/views/upmin/partials/actions) and you can see how the partials list is generated in the [RenderHelper](https://github.com/upmin/upmin-admin-ruby/blob/master/lib/upmin/railties/render_helpers.rb#L95) class.
 
 The directory for action partials is `app/views/upmin/partials/actions`.
 
@@ -26,7 +26,7 @@ Associations are models related to another model. For example, a User may have s
 
 You can find the [default partial for associations here](https://github.com/upmin/upmin-admin-ruby/tree/master/app/views/upmin/partials/associations) and you can see how the partials list is generated in the [RenderHelper](https://github.com/upmin/upmin-admin-ruby/blob/master/lib/upmin/railties/render_helpers.rb#L64) class.
 
-The directory for action partials is `app/views/upmin/partials/associations`.
+The directory for association partials is `app/views/upmin/partials/associations`.
 
 
 ### Attributes
@@ -35,6 +35,12 @@ Attributes are single pieces of data inside of a model. For example, `name` coul
 
 You can see how the partials list is generated in the [RenderHelper](https://github.com/upmin/upmin-admin-ruby/blob/master/lib/upmin/railties/render_helpers.rb#L31) class.
 
-The directory for action partials is `app/views/upmin/partials/attributes`.
+The directory for attribute partials is `app/views/upmin/partials/attributes`.
 
+### Models
 
+Models are pretty self explanatory. These are things like a User, or an Order. There are two types of partials for these - one for creating new models, and one for editing existing ones. The names are always the same, but the partial for new models is always prefixed with `_new`.
+
+You can find the [default partial for models here](https://github.com/upmin/upmin-admin-ruby/tree/master/app/views/upmin/partials/models) and you can see how the partials list is generated in the [RenderHelper](https://github.com/upmin/upmin-admin-ruby/blob/master/lib/upmin/railties/render_helpers.rb#L5) class.
+
+The directory for model partials is `app/views/upmin/partials/models`.

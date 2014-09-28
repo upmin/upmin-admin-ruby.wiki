@@ -52,4 +52,22 @@ Parameters are the names of arguments you will be passing into actions. For exam
 
 You can find the [default partials for parameters here](https://github.com/upmin/upmin-admin-ruby/tree/master/app/views/upmin/partials/parameters) and you can see how the partials list is generated in the [RenderHelper](https://github.com/upmin/upmin-admin-ruby/blob/master/lib/upmin/railties/render_helpers.rb#L123) class.
 
-The directory for model parameters is `app/views/upmin/partials/parameters`.
+The directory for parameter partials is `app/views/upmin/partials/parameters`.
+
+
+### Search Boxes
+
+Search Boxes are the boxes shown to the right of the results on the search page. This dictates what you can search by. Customization for this is not heavily supported, so create an issue and let us know if you need more customization for it.
+
+You can find the [default partials for search boxes here](https://github.com/upmin/upmin-admin-ruby/tree/master/app/views/upmin/partials/search_boxes) and you can see how the partials list is generated in the [RenderHelper](https://github.com/upmin/upmin-admin-ruby/blob/master/lib/upmin/railties/render_helpers.rb#L180) class.
+
+The directory for search box partials is `app/views/upmin/partials/search_boxes`.
+
+
+### Search Results
+
+Search results are the results shown to the left of the search options on the search page.
+
+You can find the [default partials for search results here](https://github.com/upmin/upmin-admin-ruby/tree/master/app/views/upmin/partials/search_results) and you can see how the partials list is generated in the [RenderHelper](https://github.com/upmin/upmin-admin-ruby/blob/master/lib/upmin/railties/render_helpers.rb#L155) class.
+
+The directory for search result partials is `app/views/upmin/partials/search_results`.

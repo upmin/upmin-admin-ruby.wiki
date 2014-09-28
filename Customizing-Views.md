@@ -1,3 +1,25 @@
+Customizing models is pretty simple once you get the hang of it, but at first it can seem odd due to the fact that you need to figure out how Upmin Admin determines which partial to render. Because of this, the beginning of these docs is dedicated to how partials are chosen and rendered.
+
+### The `up_render` method
+
+Upmin Admin uses a custom render method to render.. well pretty much anything. You can see the source for this file here: https://github.com/upmin/upmin-admin-ruby/blob/master/lib/upmin/railties/render.rb
+
+In short, what this method does is determine what it is trying to render, calls the appropriate `RenderHelpers` method to determine the options and partials, and then iterates through the partials until it finds one that exists. 
+
+
+### Overriding/Customizing any Controllers, Views, or Partials
+
+Upmin Admin is a Rails engine, which means that you can override any controller, view, or partial in your own application, and the engine will use your file instead of the default file. This means that customizing any view or partial is just a matter of figuring out the directory structure, and creating a file with the same name, in the same directory, and it will be used. Keep this in mind and you shouldn't have any problems customizing things.
+
+
+### Attributes
+
+Attributes are single pieces of data inside of a model. For example, `name` could be an attribute of the User class. If you would like to see a list of currently supported attribute types, you can [check here](https://github.com/upmin/upmin-admin-ruby/tree/master/app/views/upmin/partials/attributes).
+
+
+
+
+
 # Customizing Model Views in upmin-admin
 
 One of the most common things you will want to do with your admin pages is customize how things are displayed. Below we cover how everything is rendered in `upmin-admin`, as well as how to customize those views. You can also find videos demonstrating some customizations on [the Upmin website](https://www.upmin.com/admin-rails).

@@ -44,3 +44,12 @@ Models are pretty self explanatory. These are things like a User, or an Order. T
 You can find the [default partial for models here](https://github.com/upmin/upmin-admin-ruby/tree/master/app/views/upmin/partials/models) and you can see how the partials list is generated in the [RenderHelper](https://github.com/upmin/upmin-admin-ruby/blob/master/lib/upmin/railties/render_helpers.rb#L5) class.
 
 The directory for model partials is `app/views/upmin/partials/models`.
+
+
+### Parameters
+
+Parameters are the names of arguments you will be passing into actions. For example, if a User has an `issue_coupon(percent)` method, `percent` would be a parameter for the `issue_coupon` action. 
+
+You can find the [default partials for parameters here](https://github.com/upmin/upmin-admin-ruby/tree/master/app/views/upmin/partials/parameters) and you can see how the partials list is generated in the [RenderHelper](https://github.com/upmin/upmin-admin-ruby/blob/master/lib/upmin/railties/render_helpers.rb#L123) class.
+
+The directory for model parameters is `app/views/upmin/partials/parameters`.

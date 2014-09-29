@@ -30,17 +30,6 @@ mount Upmin::Engine => '/ice-ice-baby'
 And you would access your admin page at `localhost:3000/ice-ice-baby` or `yoursite.com/ice-ice-baby`.
 
 
-### Rails 4.2
-
-If you are using Rails 4.2, you need to add the following to your gemfile:
-
-```ruby
-gem 'ransack', github: 'activerecord-hackery/ransack', branch: 'rails-4.2'
-```
-
-`upmin-admin` currently depends on ransack, and you need to use the 4.2 branch of ransack due to changes in ActiveRecord.
-
-
 ## Customization
 
 Almost everything inside of Upmin Admin can be customized, but sadly most of it isn't documented yet. If you can't figure out how to customize something please [create an issue](https://github.com/upmin/upmin-admin-ruby/issues) and we will try to help out and update the docs. Here are the documented ways to customize things:

@@ -35,6 +35,8 @@ And you would access your admin page at `localhost:3000/ice-ice-baby` or `yoursi
 Almost everything inside of Upmin Admin can be customized, but sadly most of it isn't documented yet. If you can't figure out how to customize something please [create an issue](https://github.com/upmin/upmin-admin-ruby/issues) and we will try to help out and update the docs. Here are the documented ways to customize things:
 
 - [Configurations](Configurations) - This is used to customize things like which models are shown in Upmin Admin.
+- [Models](Customizing-Models)
+- [Views](Customizing-Views)
 
 
 ## Going Forward

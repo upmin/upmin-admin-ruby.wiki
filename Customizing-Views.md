@@ -1,4 +1,4 @@
-Customizing models is pretty simple once you get the hang of it, but at first it can seem odd due to the fact that you need to figure out how Upmin Admin determines which partial to render. Because of this, the beginning of these docs is dedicated to how partials are chosen and rendered.
+Customizing views is pretty simple once you get the hang of it, but at first it can seem odd due to the fact that you need to figure out how Upmin Admin determines which partial to render. Because of this, the beginning of these docs is dedicated to how partials are chosen and rendered.
 
 ### The `up_render` method
 

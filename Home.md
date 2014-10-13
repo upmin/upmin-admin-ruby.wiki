@@ -29,6 +29,14 @@ mount Upmin::Engine => '/ice-ice-baby'
 
 And you would access your admin page at `localhost:3000/ice-ice-baby` or `yoursite.com/ice-ice-baby`.
 
+If your Rails application uses [will_paginate](https://github.com/mislav/will_paginate), Upmin Admin will use this instead of [Kaminari](https://github.com/amatsuda/kaminari#kaminari---). Upmin Admin uses [Bootstrap](http://getbootstrap.com) for styling, so to style the pagination correctly for will_paginate, you should add the following to your Rails application's Gemfile:
+
+```ruby
+gem 'will_paginate-bootstrap'
+```
+
+This won't impact the styling of your Rails application (unless you choose to use it, in which case please refer to the will_paginate-bootstrap [documentation](https://github.com/bootstrap-ruby/will_paginate-bootstrap#will_paginate-bootstrap) for details).
+
 
 ## Customization
 

@@ -4,7 +4,8 @@ Configurations are used to customize things that are typically global across all
 
 ```ruby
 Upmin.configure do |config|
-  # Configurations go here - eg config.models = [:user, :order, :product]
+  # Configurations go here - e.g.: 
+  # config.models = [:user, :order, :product]
 end
 ```
 
@@ -14,6 +15,7 @@ Available configurations are:
 
 - **colors** - This overrides the default list of colors used to highlight models. Please reference [lib/upmin/configuration.rb](https://github.com/upmin/upmin-admin-ruby/blob/master/lib/upmin/configuration.rb#L88) for a full list of supported colors.
 
+**items_per_page** - (integer) This overrides the default of 30 items per page. This (or the default if not overidden here) can in turn per specified on a per model basis.
 
 If you think another config should be added feel free to [create an issue](https://github.com/upmin/upmin-admin-ruby/issues).
 

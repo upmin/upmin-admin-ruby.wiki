@@ -11,7 +11,7 @@ class AdminProduct < Upmin::Model
 
   # The items_per_page method overrides the number of items shown for a model from the default of 30.
   # (The global default can also be modified in the upmin config initializer.)
-  # items_per_page 15
+  items_per_page 15
 
 
   # The actions method overwrites all actions and uses the provided list of models.

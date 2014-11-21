@@ -14,7 +14,7 @@ class AdminProduct < Upmin::Model
   items_per_page 15
 
 
-  # The actions method overwrites all actions and uses the provided list of models.
+  # The actions method overwrites all actions and uses the provided list of methods.
   actions :update_price
 
   # You can use custom methods inside of admin that are explicitly for admin pages. For example, you might want a method to update the price and automatically add a 10% markup.

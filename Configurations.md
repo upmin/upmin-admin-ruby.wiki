@@ -11,7 +11,7 @@ end
 
 Available configurations are:
 
-- **models** - This is a list of models you want to show up in your Upmin Admin pages.
+- **models** - This is a list of models you want to appear in your Upmin Admin pages.
 
 - **colors** - This overrides the default list of colors used to highlight models. Please reference [lib/upmin/configuration.rb](https://github.com/upmin/upmin-admin-ruby/blob/master/lib/upmin/configuration.rb#L88) for a full list of supported colors.
 

@@ -13,7 +13,6 @@ class AdminProduct < Upmin::Model
   # (The global default can also be modified in the upmin config initializer.)
   items_per_page 15
 
-
   # The actions method overwrites all actions and uses the provided list of methods.
   actions :update_price
 

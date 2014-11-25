@@ -13,7 +13,7 @@ end
 
 ## Without Devise
 
-If you aren't using devise and you want to add authentication, you can do this by overriding the `application_controller` used by Upmin Admin. To do this, create the controller `app/controllers/upmin/application_controller.rb` and fill it with contens similar to this:
+If you aren't using devise and you want to add authentication, you can do this by overriding the `application_controller` used by Upmin Admin. To do this, create the controller `app/controllers/upmin/application_controller.rb` with contents similar to this:
 
 ```ruby
 module Upmin

@@ -4,7 +4,7 @@
 
 **NOTE** - The videos are currently outdated, and are only relevant for versions below `0.1.0`. Please refer to the docs for recent releases until we get them updated.
 
-If you want to check out some videos demonstrating Upmin Admin, most of the mmajor features, and a few tutorials on customization you can do so here: [https://www.upmin.com/admin-rails](https://www.upmin.com/admin-rails).
+If you want to check out some videos demonstrating Upmin Admin, most of the major features, and a few tutorials on customization you can do so here: [https://www.upmin.com/admin-rails](https://www.upmin.com/admin-rails).
 
 
 ## Installation

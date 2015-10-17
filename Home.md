@@ -40,18 +40,6 @@ Almost everything inside of Upmin Admin can be customized, but sadly most of it 
 - [Views](Customizing-Views)
 
 
-## Going Forward
-
-Upmin Admin is new. It has been live for less than a few months, so there are going to be things missing. If you want to make it better, get involved and [create issues](https://github.com/upmin/upmin-admin-ruby/issues) when you find bugs or want new features, and [contribute](Contribute) with pull requests.
-
-The major features that are being worked on now are:
-
-1. Mongoid support
-2. Fixing bugs as we find them
-3. Adding widgets
-4. Implementing the dashboard
-
-
 ## Support & Feedback
 
 GitHub - [Create an Issue](https://github.com/upmin/upmin-admin-ruby/issues)

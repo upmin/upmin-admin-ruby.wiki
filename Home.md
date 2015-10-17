@@ -54,12 +54,4 @@ The major features that are being worked on now are:
 
 ## Support & Feedback
 
-We are always looking for feedback and suggestions. We prefer that you create a GitHub issue, but you can use any of the following to contact us:
-
-Email - [support+admin@upmin.com](support+admin@upmin.com)
-
-Twitter - [@UpminSupport](https://twitter.com/upminsupport)
-
 GitHub - [Create an Issue](https://github.com/upmin/upmin-admin-ruby/issues)
-
-Please note that this is an open source project, and we can't always respond immediately, but we do try to respond to all inquiries within 24 hours and are usually much faster to respond.
